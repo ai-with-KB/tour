@@ -1,0 +1,29 @@
+{
+  "name": "tolk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Private, temporary chat rooms where everyone types or speaks their own language.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.ts",
+    "demo": "TRANSLATOR=demo node server/main.ts",
+    "dev": "node --env-file-if-exists=.env --watch server/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource-variable/onest": "^6.0.0",
+    "qrcode-generator": "^2.0.4",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2"
+  }
+}
